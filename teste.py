@@ -21,5 +21,5 @@ while True:
     elif guess > secret_number:
         print("Too high! 📈")
     else:
-        print(f"🎉 Correct! You guessed it in {attempts} tries.")
+        print(f"Correct! You guessed it in {attempts} tries.")
         break
